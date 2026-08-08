@@ -1,3 +1,6 @@
+[![CI](https://github.com/Snilloc-7/devops-intern-final/actions/workflows/ci.yml/badge.svg)](https://github.com/Snilloc-7/devops-intern-final/actions/workflows/ci.yml)
+
+
 # DevOps Intern Final Assessment
 
 **Name:** Collins adjei
