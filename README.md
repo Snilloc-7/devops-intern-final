@@ -12,3 +12,12 @@ Grafana Loki.
 ## How to Run
 See each numbered section below for setup and run instructions for
 each part of the pipeline.
+
+## Step 2: Linux & Scripting Basics
+Run `./scripts/sysinfo.sh` to print the current user, date, and disk usage.
+
+
+## Step 3: Docker Basics
+Build: `docker build -t devops-intern-final .`
+Run:   `docker run devops-intern-final`
+Expected output: `Hello, DevOps!`
