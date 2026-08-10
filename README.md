@@ -29,3 +29,8 @@ Expected output: `Hello, DevOps!`
 Workflow file: `.github/workflows/ci.yml`
 Runs automatically on every push - checks out the repo, sets up Python 3.11, and runs `hello.py`.
 See the CI badge above for current status.
+
+## Step 5: Nomad Deployment
+Start a dev agent: `sudo nomad agent -dev `
+Run the job:       `nomad job run nomad/hello.nomad`
+Check status:      `nomad job status hello`
