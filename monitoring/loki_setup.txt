@@ -1,0 +1,10 @@
+# Loki Setup Notes
+
+How I started Loki:
+docker run -d --name=loki -p 3100:3100 grafana/loki:2.9.0
+
+How I forwarded container logs to Loki:
+docker run --log-driver=loki --log-opt loki-url="http://localhost:3100/loki/api/v1/push" devops-intern-final
+
+Command used to view logs:
+curl -G -s "http://localhost:3100/loki/api/v1/query_range" --data-urlencode 'query={container_name="vigorous_cerf"}'
