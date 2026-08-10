@@ -24,3 +24,8 @@ Run `./scripts/sysinfo.sh` to print the current user, date, and disk usage.
 Build: `docker build -t devops-intern-final .`
 Run:   `docker run devops-intern-final`
 Expected output: `Hello, DevOps!`
+
+## Step 4: CI/CD with GitHub Actions
+Workflow file: `.github/workflows/ci.yml`
+Runs automatically on every push - checks out the repo, sets up Python 3.11, and runs `hello.py`.
+See the CI badge above for current status.
