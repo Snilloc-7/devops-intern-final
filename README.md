@@ -34,3 +34,13 @@ See the CI badge above for current status.
 Start a dev agent: `sudo nomad agent -dev `
 Run the job:       `nomad job run nomad/hello.nomad`
 Check status:      `nomad job status hello`
+
+## Step 6: Monitoring with Grafana Loki
+
+Loki started with: `docker run -d --name=loki -p 3100:3100 grafana/loki:2.9.0`
+
+Logs forwarded to Loki via the `--log-driver=loki` flag on `docker run`.
+
+Logs queried back out with `curl` against Loki's query API.
+
+See `monitoring/loki_setup.txt` for exact commands used.
