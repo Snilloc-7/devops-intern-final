@@ -44,3 +44,9 @@ Logs forwarded to Loki via the `--log-driver=loki` flag on `docker run`.
 Logs queried back out with `curl` against Loki's query API.
 
 See `monitoring/loki_setup.txt` for exact commands used.
+
+## Step 7: Extra Credit - MLflow
+Logged a dummy experiment run using `mlflow/dummy_experiment.py`.
+Run: `python mlflow/dummy_experiment.py`
+View results: `mlflow ui` then open http://localhost:5000
+Logged: learning_rate = 0.01, accuracy = 0.87
